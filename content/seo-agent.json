@@ -406,6 +406,43 @@
           "answer": "Yes. We provide contract office cleaning for businesses, managing agents and serviced offices, with one named account manager and a photo report after every clean."
         }
       ]
+    },
+    "/end-of-tenancy-cleaning/north-west-london": {
+      "updatedAt": "2026-11-09T08:00:50.710Z",
+      "title": "End of Tenancy Cleaning St John's Wood | Fresh Finish",
+      "description": "End of tenancy cleaning in St John's Wood for tenants, landlords and letting agents. Fixed prices from £120, with before and after photos of every room.",
+      "sections": [
+        {
+          "heading": "End of tenancy cleaning in St John's Wood and Hampstead",
+          "paragraphs": [
+            "St John's Wood and Hampstead are full of mansion block flats and high-spec apartments, so the checkout standard is strict. We clean to the inventory: kitchen and appliances, bathrooms and limescale, inside cupboards and wardrobes, skirting boards, doors and switches, windows and sills, and floors throughout.",
+            "Every room is photographed before and after, and the photos are saved in your portal. If your agent or landlord questions anything at checkout, there is a record to look at rather than an argument about who left what.",
+            "Prices in NW8 and NW3 start at £120 for a studio flat and rise by property size, with one bathroom included. Larger or luxury homes, and anything of five bedrooms or more, are confirmed after we have seen the property."
+          ]
+        },
+        {
+          "heading": "Move out cleans in Kilburn, Willesden and the NW6 and NW10 postcodes",
+          "paragraphs": [
+            "Kilburn and Willesden are mostly flats and family houses, often with tenants moving on the same day the next ones move in. We work to a fixed price agreed before the job so there is no change on the day.",
+            "The property needs to be clear of personal items before the team arrives, so the whole flat or house can be finished properly and on time. White goods are not part of the standard clean, but the oven, fridge freezer, washing machine and tumble dryer can be added for £55, with carpets at £80 per room.",
+            "If anything is flagged at checkout, tell us within 48 hours and we come back and put it right, with photos to prove it. Letting agents managing several properties across NW2, NW6 and NW10 can see each job in their own portal."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you clean mansion block flats in St John's Wood?",
+          "answer": "Yes. We clean flats and houses across St John's Wood and the NW8 area. Larger or high-spec homes are confirmed after we have seen the property, and any home of five bedrooms or more is quoted the same way."
+        },
+        {
+          "question": "Can my letting agent see the before and after photos?",
+          "answer": "Yes. Every room is photographed before and after, and the photos are saved in the agent's own portal. We can also send the tenant or landlord a link to every before and after photo on request."
+        },
+        {
+          "question": "Is the oven included in an end of tenancy clean in Kilburn or Willesden?",
+          "answer": "White goods are not in the standard clean. The white goods deep clean covers the oven, fridge freezer, washing machine and tumble dryer for £55 and can be added when you price your property online."
+        }
+      ]
     }
   }
 }
