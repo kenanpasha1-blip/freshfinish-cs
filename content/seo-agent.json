@@ -443,6 +443,43 @@
           "answer": "White goods are not in the standard clean. The white goods deep clean covers the oven, fridge freezer, washing machine and tumble dryer for £55 and can be added when you price your property online."
         }
       ]
+    },
+    "/end-of-tenancy-cleaning/north-east-london": {
+      "updatedAt": "2026-11-11T08:00:47.488Z",
+      "title": "End of Tenancy Cleaning North East London | Fresh Finish",
+      "description": "End of tenancy cleaning in North East London for tenants, landlords and letting agents. Fixed prices from £120, before and after photos of every room.",
+      "sections": [
+        {
+          "heading": "What an end of tenancy clean in North East London covers",
+          "paragraphs": [
+            "Every clean follows the inventory and checkout standard, so the kitchen and appliances, bathrooms and limescale, inside cupboards and wardrobes, skirting boards, doors and switches, windows and sills, and the floors throughout are all worked through before the property is handed back.",
+            "Each price is a starting price for that property size and includes one bathroom. White goods are not part of the standard clean, so if the oven, fridge freezer, washing machine and tumble dryer need doing, that is the £55 add-on. Carpets are £80 per room and any extra bathroom is £20.",
+            "Properties of 5 bedrooms or more, and larger or luxury homes, are confirmed once we have seen them. For everything else you can price your flat or house online in seconds, or call 020 3927 4499 and we will quote the same day."
+          ]
+        },
+        {
+          "heading": "Evidence for checkout and deposit disputes",
+          "paragraphs": [
+            "Letting agents turning properties round between tenants need more than a promise that the job was done. Every room is photographed before and after, and those photos are saved in your own portal so each job can be checked without chasing anyone.",
+            "If a tenant or landlord wants to see the work for themselves, we can send them a link to every before and after photo. That record is there if anything about the condition of the property is later disputed.",
+            "Should anything be flagged at checkout, tell us within 48 hours and we come back and put it right, with photos to show it has been done. The team is fully insured and certificates are available on request."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the oven cleaned as part of the standard end of tenancy price?",
+          "answer": "No. White goods are not included in the standard clean. The oven, fridge freezer, washing machine and tumble dryer are covered by the white goods deep clean at £55."
+        },
+        {
+          "question": "Can my letting agent see the before and after photos?",
+          "answer": "Yes. Every room is photographed before and after, and the photos are saved in the agent's own portal. We can also send a tenant or landlord a link to them."
+        },
+        {
+          "question": "How do I get a price for a move out clean in North East London?",
+          "answer": "Price your property online in seconds with the calculator, or call 020 3927 4499 and we will quote the same day."
+        }
+      ]
     }
   }
 }
