@@ -517,6 +517,43 @@
           "answer": "You can price your property online in seconds with our calculator, or call 020 3927 4499 and we will quote the same day."
         }
       ]
+    },
+    "/end-of-tenancy-cleaning-london": {
+      "updatedAt": "2026-12-02T08:00:45.511Z",
+      "title": "End of Tenancy Cleaning London | Fresh Finish",
+      "description": "End of tenancy cleaning in London for tenants, landlords and letting agents. Per-property pricing, agent checklists followed and a 48-hour re-clean.",
+      "sections": [
+        {
+          "heading": "Booking an end of tenancy clean in East London",
+          "paragraphs": [
+            "East London is one of our primary service areas for end of tenancy cleaning. We regularly work in Shoreditch, Hackney, Bethnal Green, Bow and the surrounding areas, for tenants moving out, landlords between lets and letting agents handing over keys.",
+            "If you are moving out of a flat or house nearby, send us your postcode before you book and we will confirm whether we cover your street. Every enquiry is reviewed, so you get a clear answer and an accurate per-property quote rather than an automated booking.",
+            "Month-end is when most tenancies finish, and it is our busiest time. If your check-out date falls at the end of the month, get in touch as early as you can. We will always try to fit in short-notice cleans where we have space."
+          ]
+        },
+        {
+          "heading": "End of lease and move-out cleaning, the same job under another name",
+          "paragraphs": [
+            "Some people call it an end of lease clean, a move-out clean or an end of contract clean. Whatever name your landlord or agent uses, the aim is the same: getting the property ready to pass the check-out inspection so the deposit is not reduced and the next let is not delayed.",
+            "When you enquire, tell us the size of the property, your postcode, your move-out date and whether your tenancy agreement asks for professionally cleaned carpets. If your agent has sent a check-out or inventory checklist, forward it and we will work to it.",
+            "We then come back with a single price for the property. You know the total before we start, and any extras such as carpet shampooing are quoted separately so you only pay for what you need."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is an end of lease clean different from an end of tenancy clean?",
+          "answer": "No. They are two names for the same move-out clean. Ours covers the kitchen, bathrooms, bedrooms, living areas, hallways and stairs, with the oven, limescale and inside of cupboards all included."
+        },
+        {
+          "question": "What should I send to get a move-out cleaning quote?",
+          "answer": "Your postcode, the size of the property, your preferred date, any check-out or inventory checklist from your agent, and whether carpets need shampooing. We will review it and come back with a per-property price."
+        },
+        {
+          "question": "What happens if the letting agent finds something you missed?",
+          "answer": "Every clean ends with a final walk-through. If something has genuinely been missed, tell us within 48 hours of the clean and we will come back and put it right."
+        }
+      ]
     }
   }
 }
